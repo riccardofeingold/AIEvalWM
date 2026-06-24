@@ -1,0 +1,44 @@
+[
+  {
+    "file": "ood_act_1.mp4",
+    "policy": "ACT",
+    "sample": 34,
+    "psnr": 23.2,
+    "ssim": 0.843
+  },
+  {
+    "file": "ood_act_2.mp4",
+    "policy": "ACT",
+    "sample": 32,
+    "psnr": 22.8,
+    "ssim": 0.838
+  },
+  {
+    "file": "ood_dp_1.mp4",
+    "policy": "Diffusion Policy",
+    "sample": 18,
+    "psnr": 22.5,
+    "ssim": 0.828
+  },
+  {
+    "file": "ood_dp_2.mp4",
+    "policy": "Diffusion Policy",
+    "sample": 28,
+    "psnr": 22.5,
+    "ssim": 0.825
+  },
+  {
+    "file": "ood_fm_1.mp4",
+    "policy": "Flow Matching",
+    "sample": 0,
+    "psnr": 23.0,
+    "ssim": 0.833
+  },
+  {
+    "file": "ood_fm_2.mp4",
+    "policy": "Flow Matching",
+    "sample": 8,
+    "psnr": 22.7,
+    "ssim": 0.845
+  }
+]
